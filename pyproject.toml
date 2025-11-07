@@ -1,0 +1,22 @@
+[project]
+name = "status-r"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Daniel da Rosa",email = "danieldrster@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "streamlit (>=1.51.0,<2.0.0)",
+    "pandas (>=2.3.3,<3.0.0)",
+    "altair (>=5.5.0,<6.0.0)",
+    "vl-convert-python (>=1.8.0,<2.0.0)",
+    "docxtpl (>=0.20.1,<0.21.0)",
+    "openpyxl (>=3.1.5,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

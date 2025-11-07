@@ -1,0 +1,21 @@
+# Este arquivo vai em: .streamlit/config.toml
+
+[theme]
+
+# Cor de fundo principal da página
+# (Um "dark gray" suave, não preto total)
+backgroundColor = "#515050ff"
+
+# Cor de fundo da sidebar e elementos secundários
+# (Um cinza um pouco mais claro para dar contraste)
+secondaryBackgroundColor = "#515050ff"
+
+# Cor do texto principal
+textColor = "#FAFAFA"
+
+# Cor de destaque (botões, sliders, etc.)
+# Vamos usar o Laranja dos seus gráficos para ficar coeso!
+primaryColor = "#FFA500"
+
+# Fonte padrão
+font = "sans serif"

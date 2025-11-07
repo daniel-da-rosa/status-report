@@ -1,0 +1,20 @@
+# Ambiente virtual do Poetry
+/.venv
+.venv/
+
+# Caches do Python
+__pycache__/
+*.pyc
+*.pyo
+*~
+
+# Arquivos de dados e relatórios gerados
+*.xlsx
+*.docx
+
+# Exceção para o TEMPLATE
+# (Esta linha "des-ignora" o seu template, o que é bom)
+!templates/Modelo_status_report.docx
+
+# Arquivos de sistema
+.DS_Store
